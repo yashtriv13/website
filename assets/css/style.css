@@ -124,7 +124,7 @@ h1, h2, h3, h4, h5, h6 {
   padding: 15px;
   overflow-y: auto;
 }
-@media (max-width: 992px) {
+@media (max-width: 991.98px) {
   #header {
     width: 300px;
     background: #fff;
@@ -286,7 +286,44 @@ h1, h2, h3, h4, h5, h6 {
 #hero .social-links a:hover {
   color: #0563bb;
 }
-@media (max-width: 992px) {
+#hero .hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+#hero .hero-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 12px 20px;
+  border-radius: 50px;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  transition: 0.3s;
+}
+#hero .hero-action.primary {
+  color: #fff;
+  background: #0563bb;
+}
+#hero .hero-action.primary:hover {
+  color: #fff;
+  background: #0678e3;
+}
+#hero .hero-action.secondary {
+  color: #45505b;
+  border: 1px solid #b9c3ce;
+  background: rgba(255, 255, 255, 0.7);
+}
+#hero .hero-action.secondary:hover {
+  color: #0563bb;
+  border-color: #0563bb;
+  background: #fff;
+}
+@media (max-width: 991.98px) {
   #hero {
     text-align: center;
   }
@@ -298,6 +335,9 @@ h1, h2, h3, h4, h5, h6 {
     margin-top: 10px;
     font-size: 20px;
     line-height: 24px;
+  }
+  #hero .hero-actions {
+    justify-content: center;
   }
 }
 
@@ -372,6 +412,16 @@ section {
   font-weight: 700;
   font-size: 26px;
   color: #728394;
+}
+@media (max-width: 992px) {
+  #about {
+    height: auto;
+    min-height: 100vh;
+  }
+  .Vmiddle {
+    position: static;
+    transform: none;
+  }
 }
 .about .content ul {
   list-style: none;
@@ -627,6 +677,251 @@ section {
 }
 
 /*--------------------------------------------------------------
+# Publications
+--------------------------------------------------------------*/
+.publications .publication-card {
+  display: flex;
+  gap: 18px;
+  height: 100%;
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #e6e9ec;
+  border-radius: 8px;
+  color: #45505b;
+  transition: 0.3s;
+}
+.publications .publication-card:hover {
+  border-color: #0563bb;
+  box-shadow: 0 12px 30px rgba(69, 80, 91, 0.12);
+  transform: translateY(-3px);
+}
+.publications .publication-icon {
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #eef6ff;
+  color: #0563bb;
+  font-size: 24px;
+}
+.publications h3 {
+  margin: 0 0 10px;
+  color: #45505b;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.publications p {
+  margin: 0 0 6px;
+  color: #272829;
+  font-weight: 600;
+}
+.publications span {
+  color: #728394;
+  font-size: 14px;
+}
+@media (max-width: 576px) {
+  .publications .publication-card {
+    padding: 22px;
+    gap: 14px;
+  }
+  .publications .publication-icon {
+    flex-basis: 42px;
+    width: 42px;
+    height: 42px;
+    font-size: 21px;
+  }
+}
+
+/*--------------------------------------------------------------
+# Recognition
+--------------------------------------------------------------*/
+.recognition .recognition-card {
+  height: 100%;
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #e6e9ec;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+.recognition .recognition-card:hover {
+  border-color: #d7e6f5;
+  box-shadow: 0 12px 30px rgba(69, 80, 91, 0.1);
+}
+.recognition .recognition-card-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.recognition .recognition-card-title i {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #eef6ff;
+  color: #0563bb;
+  font-size: 23px;
+}
+.recognition .recognition-card-title h3 {
+  margin: 0;
+  color: #45505b;
+  font-size: 20px;
+  font-weight: 700;
+}
+.recognition .recognition-item {
+  display: block;
+  padding: 16px 0;
+  border-top: 1px solid #edf0f2;
+  color: #45505b;
+}
+.recognition .recognition-item:hover h4 {
+  color: #0563bb;
+}
+.recognition .recognition-item h4 {
+  margin: 0 0 7px;
+  color: #45505b;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+  transition: 0.3s;
+}
+.recognition .recognition-item p {
+  margin: 0 0 5px;
+  color: #272829;
+  font-size: 14px;
+  font-weight: 600;
+}
+.recognition .recognition-item span {
+  color: #728394;
+  font-size: 13px;
+}
+@media (max-width: 576px) {
+  .recognition .recognition-card {
+    padding: 22px;
+  }
+}
+
+/*--------------------------------------------------------------
+# Awards
+--------------------------------------------------------------*/
+.awards .award-card {
+  display: flex;
+  gap: 18px;
+  height: 100%;
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #e6e9ec;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+.awards .award-card:hover {
+  border-color: #0563bb;
+  box-shadow: 0 12px 30px rgba(69, 80, 91, 0.1);
+  transform: translateY(-3px);
+}
+.awards .award-icon {
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #eef6ff;
+  color: #0563bb;
+  font-size: 24px;
+}
+.awards h3 {
+  margin: 0 0 10px;
+  color: #45505b;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.awards p {
+  margin: 0 0 6px;
+  color: #272829;
+  font-weight: 600;
+}
+.awards span {
+  display: block;
+  margin-bottom: 12px;
+  color: #728394;
+  font-size: 14px;
+}
+.awards ul {
+  margin: 0;
+  padding-left: 18px;
+}
+.awards li {
+  margin-bottom: 8px;
+  color: #45505b;
+}
+@media (max-width: 576px) {
+  .awards .award-card {
+    padding: 22px;
+    gap: 14px;
+  }
+  .awards .award-icon {
+    flex-basis: 42px;
+    width: 42px;
+    height: 42px;
+    font-size: 21px;
+  }
+}
+
+/*--------------------------------------------------------------
+# Speaking & Service
+--------------------------------------------------------------*/
+.speaking-service .service-card {
+  height: 100%;
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #e6e9ec;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+.speaking-service .service-card:hover {
+  border-color: #0563bb;
+  box-shadow: 0 12px 30px rgba(69, 80, 91, 0.1);
+  transform: translateY(-3px);
+}
+.speaking-service .service-icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #eef6ff;
+  color: #0563bb;
+  font-size: 24px;
+}
+.speaking-service h3 {
+  margin: 0 0 10px;
+  color: #45505b;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.speaking-service p {
+  margin: 0 0 8px;
+  color: #272829;
+  font-weight: 600;
+}
+.speaking-service span {
+  color: #728394;
+  font-size: 14px;
+}
+
+/*--------------------------------------------------------------
 # Portfolio
 --------------------------------------------------------------*/
 .portfolio .portfolio-item {
@@ -669,6 +964,11 @@ section {
   overflow: hidden;
   z-index: 1;
   background: rgba(69, 80, 91, 0.8);
+  cursor: pointer;
+}
+.portfolio .portfolio-wrap:focus {
+  outline: 3px solid rgba(5, 99, 187, 0.45);
+  outline-offset: 4px;
 }
 .portfolio .portfolio-wrap::before {
   content: "";
@@ -723,10 +1023,13 @@ section {
   transition: all 0.5s ease 0s;
   z-index: 9994;
 }
+.portfolio .portfolio-wrap .portfolio-info h2,
+.portfolio .portfolio-wrap .portfolio-info h3,
 .portfolio .portfolio-wrap .portfolio-info h4 {
   font-size: 20px;
   color: #45505b;
   font-weight: 600;
+  margin-bottom: 8px;
 }
 .portfolio .portfolio-wrap .portfolio-info p {
   color: #45505b;
@@ -739,12 +1042,21 @@ section {
   text-align: center;
   z-index: 4;
 }
-.portfolio .portfolio-wrap .portfolio-links a {
-  color: #45505b;
-  margin: 0 2px;
-  font-size: 28px;
+.portfolio .portfolio-wrap .portfolio-links::before {
+  content: "View project";
   display: inline-block;
-  transition: 0.3s;
+  margin-top: 16px;
+  padding: 8px 18px;
+  border-radius: 50px;
+  background: #0563bb;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.portfolio .portfolio-wrap .portfolio-links a {
+  display: none;
 }
 .portfolio .portfolio-wrap .portfolio-links a:hover {
   color: #148af9;
@@ -767,6 +1079,26 @@ section {
   bottom: 15px;
   right: 15px;
 }
+@media (hover: none) and (max-width: 767px) {
+  .portfolio .portfolio-wrap::before {
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    opacity: 1;
+  }
+  .portfolio .portfolio-wrap .portfolio-info {
+    opacity: 1;
+  }
+  .portfolio .portfolio-wrap .portfolio-info::before {
+    top: 15px;
+    left: 15px;
+  }
+  .portfolio .portfolio-wrap .portfolio-info::after {
+    bottom: 15px;
+    right: 15px;
+  }
+}
 
 .portfolio-link button[type=submit] {
   background: #0563bb;
@@ -784,6 +1116,21 @@ section {
 --------------------------------------------------------------*/
 .portfolio-details {
   padding-top: 40px;
+}
+.project-case-study .portfolio-details-slider .swiper-slide {
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f7f8f9;
+}
+.project-case-study .portfolio-details-slider .swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.project-case-study .portfolio-details > .container > .mt-4 {
+  max-width: 850px;
 }
 .portfolio-details .portfolio-details-slider img {
   width: 100%;
@@ -831,6 +1178,12 @@ section {
 }
 .portfolio-details .portfolio-description p {
   padding: 0;
+}
+.portfolio-details iframe {
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
 }
 
 /*--------------------------------------------------------------

@@ -47,8 +47,8 @@
 <body>
 
   <!-- ======= Mobile nav toggle button ======= -->
-  <!-- <button type="button" class="mobile-nav-toggle d-xl-none"><i class="bi bi-list mobile-nav-toggle"></i></button> -->
-  <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
+  <!-- <button type="button" class="mobile-nav-toggle d-lg-none"><i class="bi bi-list mobile-nav-toggle"></i></button> -->
+  <i class="bi bi-list mobile-nav-toggle d-lg-none"></i>
   <!-- ======= Header ======= -->
   <header id="header" class="d-flex flex-column justify-content-center">
 
@@ -56,8 +56,9 @@
       <ul>
         <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
         <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
-        <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Resume</span></a></li>
-        <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>Portfolio</span></a></li>
+        <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-briefcase-alt-2"></i> <span>Resume</span></a></li>
+        <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-grid-alt"></i> <span>Portfolio</span></a></li>
+        <li><a href="#recognition" class="nav-link scrollto"><i class="bx bx-award"></i> <span>Recognition</span></a></li>
         <!--<li><a href="#services" class="nav-link scrollto"><i class="bx bx-server"></i> <span>Services</span></a></li>-->
         <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
       </ul>
@@ -71,12 +72,15 @@
       <h1>Yash Trivedi</h1>
       <p>I speak the language of <span class="typed" data-typed-items="Engineering, Business, Design"></span></p>
       <div class="social-links">
-    <!--<a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
+        <!--<a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
         <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
         <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>
         <a href="#" class="google-plus"><i class="bx bxl-skype"></i></a> -->
-        <a href="https://in.linkedin.com/in/yashtriv13" class="linkedin"><i class="bx bxl-linkedin"></i></a>
-        <a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <b style="font-size: 21px;">resume</b></a>
+        <a href="https://in.linkedin.com/in/yashtriv13" class="linkedin" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+      </div>
+      <div class="hero-actions">
+        <a href="#resume" class="hero-action primary scrollto">View Experience</a>
+        <a href="#portfolio" class="hero-action secondary scrollto">View Projects</a>
       </div>
     </div>
   </section><!-- End Hero -->
@@ -304,19 +308,6 @@
               <p>Led the Automotive design team for BAJA 2013 & 2014 by Society of Automotive Engineers(SAE)</p>
             </div>
 
-            <!-- PUBLICATIONS -->
-            <h3 class="resume-title">Publications</h3>
-            
-			  
-			  <div class="resume-item">
-              
-              
-              <ul>
-				        <li><a href="https://link.springer.com/chapter/10.1007/978-3-031-34917-1_6"> Living in a networked home: Older adults’ expectations and attitudes</a><h5>Springer Nature Switzerland 2023</h5></li>
-                <li><a href="https://dspace.mit.edu/handle/1721.1/145158">Study Platform To Test Smart Home Technologies For Older Adults</a><h5>MIT 2022</h5></li>
-				  
-              </ul>
-            </div>
           </div>
           
           
@@ -392,9 +383,8 @@
       </div>
     </section><!-- End Resume Section -->
 
-  
     <!-- ======= Portfolio Section ======= -->
-    <section id="portfolio" class="portfolio section-bg">
+    <section id="portfolio" class="portfolio">
       <div class="container" data-aos="fade-up">
 
         <div class="section-title">
@@ -432,14 +422,14 @@
 
            <!-- AGRIFY -->
            <div class="col-lg-4 col-md-6 portfolio-item filter-mobility">
-            <div class="portfolio-wrap">
+            <div class="portfolio-wrap" data-href="portfolio/project.html?project=agrify" role="link" tabindex="0" aria-label="View PM, Agrify project">
               <img src="assets/img/portfolio/agrify/icon.gif" class="img-fluid" alt="">
               <div class="portfolio-info">
                 <a href="portfolio/re.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details">
                 <h3>PM, Agrify</h3>
                 <p>Indoor grow solutions</p>
                 </a>
-                <div class="portfolio-links">
+                <div class="portfolio-links" aria-hidden="true">
                   <a href="assets/img/portfolio/portfolio-7.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 1"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
                 </div>
@@ -449,14 +439,14 @@
 
           <!-- FLOW MOBILITY -->
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobility">
-            <div class="portfolio-wrap">
+            <div class="portfolio-wrap" data-href="portfolio/project.html?project=flow-mobility" role="link" tabindex="0" aria-label="View Flow Mobility project">
               <img src="assets/img/portfolio/flow/icon.png" class="img-fluid" alt="">
               <div class="portfolio-info">
                 <a href="portfolio/re.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details">
                 <h3>Flow Mobility</h3>
                 <p>Urban mobility systems</p>
                 </a>
-                <div class="portfolio-links">
+                <div class="portfolio-links" aria-hidden="true">
                   <a href="assets/img/portfolio/portfolio-7.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 1"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
                 </div>
@@ -466,14 +456,14 @@
 
           <!-- Drug storage -->
           <div class="col-lg-4 col-md-6 portfolio-item filter-product">
-            <div class="portfolio-wrap">
+            <div class="portfolio-wrap" data-href="portfolio/project.html?project=s-otg" role="link" tabindex="0" aria-label="View S-OTG project">
               <img src="assets/img/portfolio/drug-storage/icon.gif" class="img-fluid" alt="">
               <div class="portfolio-info">
                 <a href="portfolio/re.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details">
                 <h3>S-OTG</h3>
                 <p>Drug storage device</p>
                 </a>
-                <div class="portfolio-links">
+                <div class="portfolio-links" aria-hidden="true">
                   <a href="assets/img/portfolio/portfolio-7.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 1"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
                 </div>
@@ -483,14 +473,14 @@
 
           <!-- RE -->
           <div class="col-lg-4 col-md-6 portfolio-item filter-product">
-            <div class="portfolio-wrap">
+            <div class="portfolio-wrap" data-href="portfolio/re.html" role="link" tabindex="0" aria-label="View .re project">
               <img src="assets/img/portfolio/re/icon.jpg" class="img-fluid" alt="">
               <div class="portfolio-info">
                 <a href="portfolio/re.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details">
                   <h2>.re</h2>
                   <p>Experential game</p>
                 </a>
-                <div class="portfolio-links">
+                <div class="portfolio-links" aria-hidden="true">
                   <a href="assets/img/portfolio/re/icon.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 2"><i class="bx bx-plus"></i></a>
                   <a href="portfolio/re.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
                 </div>
@@ -500,14 +490,14 @@
           
           <!-- BENTER-BOX -->
           <div class="col-lg-4 col-md-6 portfolio-item filter-product">
-            <div class="portfolio-wrap">
+            <div class="portfolio-wrap" data-href="portfolio/benter-box.html" role="link" tabindex="0" aria-label="View Bento Box project">
               <img src="assets/img/portfolio/benter-box/icon.png" class="img-fluid" alt="">
               <div class="portfolio-info">
                 <a href="portfolio/re.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details">
-                <h3>Benter Box</h3>
+                <h3>Bento Box</h3>
                 <p>Modular litterbox</p>
                 </a>
-                <div class="portfolio-links">
+                <div class="portfolio-links" aria-hidden="true">
                   <a href="assets/img/portfolio/benter-box/icon.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 3"><i class="bx bx-plus"></i></a>
                   <a href="portfolio/benter-box.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
                 </div>
@@ -517,14 +507,14 @@
 
           <!-- LUMOS -->
           <div class="col-lg-4 col-md-6 portfolio-item filter-product">
-            <div class="portfolio-wrap">
+            <div class="portfolio-wrap" data-href="portfolio/project.html?project=lumos" role="link" tabindex="0" aria-label="View LUMOS project">
               <img src="assets/img/portfolio/lumos/icon.png" class="img-fluid" alt="">
               <div class="portfolio-info">
                 <a href="portfolio/re.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details">
                 <h3>LUMOS</h3>
                 <p>Multipurpose lamp</p>
                 </a>
-                <div class="portfolio-links">
+                <div class="portfolio-links" aria-hidden="true">
                   <a href="assets/img/portfolio/portfolio-3.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App 2"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
                 </div>
@@ -536,14 +526,14 @@
 
           <!-- TERRENO -->
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobility">
-            <div class="portfolio-wrap">
+            <div class="portfolio-wrap" data-href="portfolio/project.html?project=terreno" role="link" tabindex="0" aria-label="View Terreno project">
               <img src="assets/img/portfolio/terreno/icon.png" class="img-fluid" alt="">
               <div class="portfolio-info">
                 <a href="portfolio/re.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details">
                 <h3>Terreno</h3>
                 <p>All-terrain vehicle</p>
                 </a>
-                <div class="portfolio-links">
+                <div class="portfolio-links" aria-hidden="true">
                   <a href="assets/img/portfolio/portfolio-5.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 2"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
                 </div>
@@ -553,14 +543,14 @@
 
           <!-- SANCTUM -->
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobility filter-product">
-            <div class="portfolio-wrap">
+            <div class="portfolio-wrap" data-href="portfolio/sanctum.html" role="link" tabindex="0" aria-label="View Sanctum project">
               <img src="assets/img/portfolio/sanctum/icon.png" class="img-fluid" alt="">
               <div class="portfolio-info">
                 <a href="portfolio/re.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details">
                 <h3>Sanctum</h3>
                 <p>Origami privacy dividers</p>
                 </a>
-                <div class="portfolio-links">
+                <div class="portfolio-links" aria-hidden="true">
                   <a href="assets/img/portfolio/portfolio-6.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App 3"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
                 </div>
@@ -570,14 +560,14 @@
           
           <!-- INNER PEACE -->
           <div class="col-lg-4 col-md-6 portfolio-item filter-product">
-            <div class="portfolio-wrap">
+            <div class="portfolio-wrap" data-href="portfolio/project.html?project=inner-peace" role="link" tabindex="0" aria-label="View Inner Peace project">
               <img src="assets/img/portfolio/inner-peace/icon.png" class="img-fluid" alt="">
               <div class="portfolio-info">
                 <a href="portfolio/re.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details">
                   <h2>Inner Peace</h2>
                   <p>Responsive meditation</p>
                 </a>
-                <div class="portfolio-links">
+                <div class="portfolio-links" aria-hidden="true">
                   <a href="assets/img/portfolio/inner-peace/icon.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 2"><i class="bx bx-plus"></i></a>
                   <a href="portfolio/re.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
                 </div>
@@ -587,14 +577,14 @@
 
           <!-- CAMBIO MOTION -->
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobility">
-            <div class="portfolio-wrap">
+            <div class="portfolio-wrap" data-href="portfolio/project.html?project=cambio-motion" role="link" tabindex="0" aria-label="View Cambio Motion project">
               <img src="assets/img/portfolio/cambio/icon.png" class="img-fluid" alt="">
               <div class="portfolio-info">
                 <a href="portfolio/re.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details">
                 <h3>Cambio Motion</h3>
                 <p>Electric vehicle plaform</p>
                 </a>
-                <div class="portfolio-links">
+                <div class="portfolio-links" aria-hidden="true">
                   <a href="assets/img/portfolio/portfolio-8.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 3"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
                 </div>
@@ -604,14 +594,14 @@
 
           <!-- FLOW METER -->
           <div class="col-lg-4 col-md-6 portfolio-item filter-digital">
-            <div class="portfolio-wrap">
+            <div class="portfolio-wrap" data-href="portfolio/project.html?project=flow-meter" role="link" tabindex="0" aria-label="View Flow Meter project">
               <img src="assets/img/portfolio/flowmeter/icon.png" class="img-fluid" alt="">
               <div class="portfolio-info">
                 <a href="portfolio/re.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details">
                 <h3>Flow Meter</h3>
                 <p>IPT smart meter</p>
                 </a>
-                <div class="portfolio-links">
+                <div class="portfolio-links" aria-hidden="true">
                   <a href="assets/img/portfolio/portfolio-9.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 3"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
                 </div>
@@ -621,14 +611,14 @@
 
           <!-- TERADATA -->
           <div class="col-lg-4 col-md-6 portfolio-item filter-digital">
-            <div class="portfolio-wrap">
+            <div class="portfolio-wrap" data-href="portfolio/project.html?project=teradata" role="link" tabindex="0" aria-label="View TeraData project">
               <img src="assets/img/portfolio/teradata/icon2.png" class="img-fluid" alt="">
               <div class="portfolio-info">
                 <a href="" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details">
                   <h2>TeraData</h2>
                   <p>Private data access</p>
                 </a>
-                <div class="portfolio-links">
+                <div class="portfolio-links" aria-hidden="true">
                   <a href="assets/img/portfolio/teradata/icon2.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 2"><i class="bx bx-plus"></i></a>
                   <a href="" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
                 </div>
@@ -638,14 +628,14 @@
 
           <!-- SECONDLIFE -->
           <div class="col-lg-4 col-md-6 portfolio-item filter-digital">
-            <div class="portfolio-wrap">
+            <div class="portfolio-wrap" data-href="portfolio/project.html?project=secondlife" role="link" tabindex="0" aria-label="View SecondLife project">
               <img src="assets/img/portfolio/second-life/icon2.png" class="img-fluid" alt="">
               <div class="portfolio-info">
                 <a href="" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details">
                   <h2>SecondLife</h2>
                   <p>Making retirement easy</p>
                 </a>
-                <div class="portfolio-links">
+                <div class="portfolio-links" aria-hidden="true">
                   <a href="assets/img/portfolio/second-life/icon2.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 2"><i class="bx bx-plus"></i></a>
                   <a href="" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
                 </div>
@@ -659,6 +649,89 @@
       </div>
     </section> <!-- End Portfolio Section -->
 
+
+    <!-- ======= Recognition Section ======= -->
+    <section id="recognition" class="recognition section-bg">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+          <h2>Recognition</h2>
+          <p>Awards, publications, talks, judging, and training across product, AI, mobility, and design.</p>
+        </div>
+
+        <div class="row gy-4">
+          <div class="col-lg-4">
+            <div class="recognition-card">
+              <div class="recognition-card-title">
+                <i class="bx bx-book-open"></i>
+                <h3>Publications</h3>
+              </div>
+              <a class="recognition-item" href="https://dspace.mit.edu/handle/1721.1/145158" target="_blank" rel="noopener">
+                <h4>Simulated Study Platform To Test Smart Home Technologies For Older Adults</h4>
+                <p>Massachusetts Institute of Technology</p>
+                <span>May 27, 2022</span>
+              </a>
+              <a class="recognition-item" href="https://link.springer.com/chapter/10.1007/978-3-031-34917-1_6" target="_blank" rel="noopener">
+                <h4>Living in a networked home: Older adults' expectations and attitudes</h4>
+                <p>Springer Nature Switzerland</p>
+                <span>Jul 9, 2023</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="recognition-card">
+              <div class="recognition-card-title">
+                <i class="bx bx-trophy"></i>
+                <h3>Awards</h3>
+              </div>
+              <div class="recognition-item">
+                <h4>Winner, MathWorks COVID-19 Design Challenge</h4>
+                <p>MIT Project Manus; Makers Impact Consortium</p>
+                <span>Jan 2020 · Associated with Massachusetts Institute of Technology</span>
+              </div>
+              <div class="recognition-item">
+                <h4>Best Smart and Shared Mobility Solution</h4>
+                <p>Gujarat Electronics and Software Industries Association</p>
+                <span>Dec 2019 · Associated with Flow Mobility</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="recognition-card">
+              <div class="recognition-card-title">
+                <i class="bx bx-microphone"></i>
+                <h3>Speaking & Service</h3>
+              </div>
+              <div class="recognition-item">
+                <h4>Technical Evaluation Judge</h4>
+                <p>Baja SAE India</p>
+                <span>Details coming soon</span>
+              </div>
+              <div class="recognition-item">
+                <h4>AI-powered Planning for Program Managers</h4>
+                <p>Amazon</p>
+                <span>Details coming soon</span>
+              </div>
+              <div class="recognition-item">
+                <h4>AI-powered Planning with Code Context</h4>
+                <p>Amazon for TPMs</p>
+                <span>Details coming soon</span>
+              </div>
+              <div class="recognition-item">
+                <h4>Entrepreneurship Talk</h4>
+                <p>VIT, India</p>
+                <span>Details coming soon</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section><!-- End Recognition Section -->
+
+  
     <!-- ======= Services Section ======= -->
     <!--
     <section id="services" class="services">

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Project - Yash Trivedi</title>
+  <meta content="Portfolio project by Yash Trivedi." name="description">
+  <meta content="product management, portfolio, Yash Trivedi" name="keywords">
+
+  <link href="../assets/img/favicon.png" rel="icon">
+  <link href="../assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <link href="../assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="../assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <main id="main">
+    <section id="portfolio-details" class="portfolio-details">
+      <div class="container">
+        <p><a href="../index.html#portfolio"><i class="bi bi-arrow-left"></i> Back to portfolio</a></p>
+
+        <div class="row gy-4">
+          <div class="col-lg-8">
+            <img id="project-image" src="../assets/img/portfolio/portfolio-details-1.jpg" class="img-fluid" alt="">
+          </div>
+
+          <div class="col-lg-4">
+            <div class="portfolio-info">
+              <h3 id="project-title">Project</h3>
+              <ul>
+                <li><strong>Category</strong>: <span id="project-category">Portfolio</span></li>
+                <li><strong>Status</strong>: Content draft pending</li>
+              </ul>
+            </div>
+            <div class="portfolio-description">
+              <h2 id="project-heading">Project story coming soon</h2>
+              <p id="project-description">
+                This page is ready for the project content. Share the story, images, outcomes, and your role, and I can turn it into a polished case study.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="preloader"></div>
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <script src="../assets/vendor/aos/aos.js"></script>
+  <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="../assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="../assets/vendor/php-email-form/validate.js"></script>
+  <script src="../assets/vendor/purecounter/purecounter.js"></script>
+  <script src="../assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="../assets/vendor/typed.js/typed.min.js"></script>
+  <script src="../assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script>
+    const projects = {
+      "agrify": {
+        title: "PM, Agrify",
+        category: "Mobility / Product",
+        image: "../assets/img/portfolio/agrify/icon.gif",
+        description: "Indoor grow solutions project page. Add the problem, your role, product decisions, impact, and visuals here."
+      },
+      "flow-mobility": {
+        title: "Flow Mobility",
+        category: "Mobility",
+        image: "../assets/img/portfolio/flow/icon.png",
+        description: "Urban mobility systems project page. Add the user problem, service model, technology, launch story, and outcomes here."
+      },
+      "s-otg": {
+        title: "S-OTG",
+        category: "Product Design",
+        image: "../assets/img/portfolio/drug-storage/icon.gif",
+        description: "Drug storage device project page. Add the product context, design constraints, prototype details, and learnings here."
+      },
+      "lumos": {
+        title: "LUMOS",
+        category: "Product Design",
+        image: "../assets/img/portfolio/lumos/icon.png",
+        description: "Multipurpose lamp project page. Add the concept, design process, materials, prototype, and outcome here."
+      },
+      "terreno": {
+        title: "Terreno",
+        category: "Mobility",
+        image: "../assets/img/portfolio/terreno/icon.png",
+        description: "All-terrain vehicle project page. Add the engineering challenge, team role, design choices, and performance results here."
+      },
+      "sanctum": {
+        title: "Sanctum",
+        category: "Mobility / Product Design",
+        image: "../assets/img/portfolio/sanctum/icon.png",
+        description: "Origami privacy dividers project page. Add the customer need, design exploration, prototype, and user feedback here."
+      },
+      "inner-peace": {
+        title: "Inner Peace",
+        category: "Product Design",
+        image: "../assets/img/portfolio/inner-peace/icon.png",
+        description: "Responsive meditation project page. Add the experience goal, interaction design, prototype details, and outcome here."
+      },
+      "cambio-motion": {
+        title: "Cambio Motion",
+        category: "Mobility",
+        image: "../assets/img/portfolio/cambio/icon.png",
+        description: "Electric vehicle platform project page. Add the venture context, platform strategy, your role, and business impact here."
+      },
+      "flow-meter": {
+        title: "Flow Meter",
+        category: "Digital",
+        image: "../assets/img/portfolio/flowmeter/icon.png",
+        description: "IPT smart meter project page. Add the system overview, product decisions, implementation details, and impact here."
+      },
+      "teradata": {
+        title: "TeraData",
+        category: "Digital",
+        image: "../assets/img/portfolio/teradata/icon2.png",
+        description: "Private data access project page. Add the privacy problem, solution architecture, user experience, and outcome here."
+      },
+      "secondlife": {
+        title: "SecondLife",
+        category: "Digital",
+        image: "../assets/img/portfolio/second-life/icon2.png",
+        description: "Making retirement easy project page. Add the customer insight, product concept, design process, and result here."
+      }
+    };
+
+    const slug = new URLSearchParams(window.location.search).get("project");
+    const project = projects[slug] || projects["agrify"];
+
+    document.title = project.title + " - Yash Trivedi";
+    document.getElementById("project-title").textContent = project.title;
+    document.getElementById("project-heading").textContent = project.title;
+    document.getElementById("project-category").textContent = project.category;
+    document.getElementById("project-description").textContent = project.description;
+
+    const image = document.getElementById("project-image");
+    image.src = project.image;
+    image.alt = project.title;
+  </script>
+</body>
+
+</html>
