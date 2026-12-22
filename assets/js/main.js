@@ -215,6 +215,32 @@
   });
 
   /**
+   * Make the full portfolio card open its project page.
+   */
+  const portfolioCards = select('.portfolio-wrap[data-href]', true)
+  portfolioCards.forEach((card) => {
+    card.querySelectorAll('a').forEach((link) => {
+      link.setAttribute('tabindex', '-1')
+    })
+
+    const openProject = () => {
+      window.location.href = card.getAttribute('data-href')
+    }
+
+    card.addEventListener('click', (event) => {
+      event.preventDefault()
+      openProject()
+    }, true)
+
+    card.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault()
+        openProject()
+      }
+    })
+  })
+
+  /**
    * Portfolio details slider
    */
   new Swiper('.portfolio-details-slider', {
@@ -278,7 +304,7 @@ document.querySelectorAll(".exp_year").forEach(function(element) {
    * Calculator for years of experience
    */
 
-var hoverTargets = document.querySelectorAll(".bx bx-file-blank");
+var hoverTargets = document.querySelectorAll(".bx-briefcase-alt-2");
   var hoverInfos = document.querySelectorAll(".hoverInfo");
 
   hoverTargets.forEach(function(hoverTarget, index) {
